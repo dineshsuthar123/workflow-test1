@@ -2,15 +2,6 @@
 Basic Calculator App — Test Repo (Easy Fixes)
 Intentional bugs: unused imports, syntax issues, linting violations.
 """
-import os
-import sys
-import json
-import math
-import re
-import time
-from typing import List, Dict, Any, Optional, Tuple
-from pathlib import Path
-from collections import defaultdict
 
 
 def add(a, b):
@@ -122,8 +113,8 @@ def count_vowels(s):
     """Count vowels in a string."""
     vowels = "aeiouAEIOU"
     count = 0
-    for l in s:
-        if l in vowels:
+    for char in s:
+        if char in vowels:
             count += 1
     return count
 
@@ -223,8 +214,8 @@ def main():
     """Main entry point."""
     calc = Calculator()
 
-    print(f"Calculator App")
-    print(f"==============")
+    print("Calculator App")
+    print("==============")
 
     result1 = calc.compute("add", 10, 20)
     print(f"10 + 20 = {result1}")
