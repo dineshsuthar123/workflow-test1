@@ -2,20 +2,8 @@
 Basic Calculator App — Test Repo (Easy Fixes)
 Intentional bugs: unused imports, syntax issues, linting violations.
 """
-import os
-import sys
-import json
-import math
-import re
-import time
-from typing import List, Dict, Any, Optional, Tuple
-from pathlib import Path
-from collections import defaultdict
-
-
-def add(a, b):
-    """Add two numbers."""
-    return a + b
+    def add(a, b):
+        return a + b
 
 
 def subtract(a, b):

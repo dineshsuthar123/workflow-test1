@@ -2,25 +2,14 @@
 Utility functions — Test Repo (Easy Fixes)
 More unused imports, f-string issues, variable naming violations.
 """
-import os
-import sys
-import json
 import csv
 import hashlib
 import base64
 import random
 import string
-import datetime
-from typing import List, Dict, Any, Optional, Union, Set, Tuple
-from pathlib import Path
-from collections import Counter, OrderedDict
-from functools import reduce
-
-
-def generate_password(length=12):
-    """Generate a random password."""
-    chars = string.ascii_letters + string.digits + string.punctuation
-    password = ''.join(random.choice(chars) for i in range(length))
+    def generate_password(length, chars):
+        password = ''.join(random.choice(chars) for i in range(length))
+        return password
     return password
 
 

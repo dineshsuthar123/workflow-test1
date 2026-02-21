@@ -2,14 +2,8 @@
 import os
 import sys
 import unittest
-import tempfile
-import json
-from pathlib import Path
 
 # Unused imports (intentional lint targets)
-from collections import defaultdict
-from typing import List, Dict
-
 sys.path.insert(0, os.path.dirname(__file__))
 
 from main import (
