@@ -2,18 +2,12 @@
 Utility functions — Test Repo (Easy Fixes)
 More unused imports, f-string issues, variable naming violations.
 """
-import os
-import sys
-import json
 import csv
 import hashlib
 import base64
 import random
 import string
-import datetime
-from typing import List, Dict, Any, Optional, Union, Set, Tuple
 from pathlib import Path
-from collections import Counter, OrderedDict
 from functools import reduce
 
 
